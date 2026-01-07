@@ -1,0 +1,6 @@
+# FE ignores
+
+FE/node_modules
+FE/package-lock.json
+FE/.vscode
+FE/.angular
